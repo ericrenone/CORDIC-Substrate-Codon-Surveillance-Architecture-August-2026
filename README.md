@@ -6,6 +6,11 @@
 
 ---
 
+* https://github.com/ericrenone/CORDIC-Codon-Dynamics-Information-Theoretic-Adaptation-in-Viral-Evolution
+* https://github.com/ericrenone/Triangular-Linear-CORDIC-Sherman-Morrison-Array-TL-CSMA
+  
+---
+
 ## Executive Synthesis
 
 Protein synthesis and the CORDIC algorithm are not structurally identical. The ribosome operates as a continuous-time stochastic system governed by thermal fluctuations; CORDIC is deterministic digital arithmetic. These are fundamentally different mathematical objects.
